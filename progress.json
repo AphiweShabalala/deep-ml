@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:32:18.070Z",
+  "generated_at": "2026-12-01T05:58:31.854Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -487,6 +487,19 @@
       "last_pushed_at": "2026-12-01T05:32:16.691Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:48": {
+      "kind": "problem",
+      "id": "48",
+      "title": "Implement Reduced Row Echelon Form (RREF) Function",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/48",
+      "path": "problems/0048-implement-reduced-row-echelon-form-rref-function",
+      "first_solved_at": "2026-12-01T05:58:30.850Z",
+      "last_pushed_at": "2026-12-01T05:58:30.850Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }
