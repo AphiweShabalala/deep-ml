@@ -10,8 +10,8 @@ def calculate_dot_product(vec1, vec2):
         The dot product of the two vectors.
     """
     # Your code here
-    vec1 = np.asarray(vec1,dtype=int)
-    vec2 = np.asarray(vec2,dtype=int)
+    vec1 = np.asarray(vec1,dtype=float)
+    vec2 = np.asarray(vec2,dtype=float)
 
     return np.dot(vec1,vec2)
     pass
