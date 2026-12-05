@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:54:38.753Z",
+  "generated_at": "2026-12-05T05:06:15.274Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -604,6 +604,19 @@
       "last_pushed_at": "2026-12-05T04:54:32.599Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:118": {
+      "kind": "problem",
+      "id": "118",
+      "title": "Compute the Cross Product of Two 3D Vectors",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/118",
+      "path": "problems/0118-compute-the-cross-product-of-two-3d-vectors",
+      "first_solved_at": "2026-12-05T05:06:09.258Z",
+      "last_pushed_at": "2026-12-05T05:06:09.258Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
