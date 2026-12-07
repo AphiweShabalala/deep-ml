@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**53** solved · 43 problems · 0 labs · 10 math · 0 intuition
+**54** solved · 44 problems · 0 labs · 10 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -53,6 +53,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Find the column space of a matrix](https://www.deep-ml.com/problems/68) | medium | 2026-12-03 | [solution](problems/0068-find-the-column-space-of-a-matrix) |
 | [Gauss-Seidel Method for Solving Linear Systems](https://www.deep-ml.com/problems/57) | medium | 2026-12-02 | [solution](problems/0057-gauss-seidel-method-for-solving-linear-systems) |
 | [Implement Reduced Row Echelon Form (RREF) Function](https://www.deep-ml.com/problems/48) | medium | 2026-12-01 | [solution](problems/0048-implement-reduced-row-echelon-form-rref-function) |
+| [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2026-12-07 | [solution](problems/0017-k-means-clustering) |
 | [Solve System of Linear Equations Using Cramer's Rule](https://www.deep-ml.com/problems/119) | medium | 2026-12-02 | [solution](problems/0119-solve-system-of-linear-equations-using-cramer-s-rule) |
 | [SVD of a 2x2 Matrix](https://www.deep-ml.com/problems/28) | hard | 2026-12-01 | [solution](problems/0028-svd-of-a-2x2-matrix) |
 
