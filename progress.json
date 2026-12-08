@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:00:43.555Z",
+  "generated_at": "2026-12-08T17:07:19.615Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -743,6 +743,17 @@
       "path": "math/0016-eigendecomposition-and-svd",
       "first_solved_at": "2026-12-08T17:00:41.846Z",
       "last_pushed_at": "2026-12-08T17:00:41.846Z"
+    },
+    "math:30": {
+      "kind": "math",
+      "id": "30",
+      "title": "ML Workflow Basics",
+      "difficulty": "easy",
+      "category": "Supervised learning setup",
+      "url": "https://www.deep-ml.com/math-problems/30",
+      "path": "math/0030-ml-workflow-basics",
+      "first_solved_at": "2026-12-08T17:07:17.287Z",
+      "last_pushed_at": "2026-12-08T17:07:17.287Z"
     }
   }
 }
