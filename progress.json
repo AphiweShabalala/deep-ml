@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:02:43.462Z",
+  "generated_at": "2026-12-10T14:11:43.589Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -802,6 +802,17 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-12-10T14:02:36.565Z",
       "last_pushed_at": "2026-12-10T14:02:36.565Z"
+    },
+    "math:4": {
+      "kind": "math",
+      "id": "4",
+      "title": "Backpropagation and the Chain Rule",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/4",
+      "path": "math/0004-backpropagation-and-the-chain-rule",
+      "first_solved_at": "2026-12-10T14:11:36.178Z",
+      "last_pushed_at": "2026-12-10T14:11:36.178Z"
     }
   }
 }
