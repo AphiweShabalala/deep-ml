@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:11:43.589Z",
+  "generated_at": "2026-12-10T14:25:29.485Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -813,6 +813,19 @@
       "path": "math/0004-backpropagation-and-the-chain-rule",
       "first_solved_at": "2026-12-10T14:11:36.178Z",
       "last_pushed_at": "2026-12-10T14:11:36.178Z"
+    },
+    "problem:24": {
+      "kind": "problem",
+      "id": "24",
+      "title": "Single Neuron",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/24",
+      "path": "problems/0024-single-neuron",
+      "first_solved_at": "2026-12-10T14:25:24.113Z",
+      "last_pushed_at": "2026-12-10T14:25:24.113Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
