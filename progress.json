@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:29:32.809Z",
+  "generated_at": "2026-12-12T05:30:59.798Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -928,6 +928,19 @@
       "last_pushed_at": "2026-12-12T05:29:29.519Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:1001": {
+      "kind": "problem",
+      "id": "1001",
+      "title": "Backward Pass of Row-wise Max Operation",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1001",
+      "path": "problems/1001-backward-pass-of-row-wise-max-operation",
+      "first_solved_at": "2026-12-12T05:30:56.803Z",
+      "last_pushed_at": "2026-12-12T05:30:56.803Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
