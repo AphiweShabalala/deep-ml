@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:52:15.391Z",
+  "generated_at": "2026-12-12T05:01:54.945Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -850,6 +850,19 @@
       "path": "math/0130-why-minibatches-gradient-variance-vs-batch-size",
       "first_solved_at": "2026-12-12T04:52:12.026Z",
       "last_pushed_at": "2026-12-12T04:52:12.026Z"
+    },
+    "problem:49": {
+      "kind": "problem",
+      "id": "49",
+      "title": "Implement Adam Optimization Algorithm",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/49",
+      "path": "problems/0049-implement-adam-optimization-algorithm",
+      "first_solved_at": "2026-12-12T05:01:51.859Z",
+      "last_pushed_at": "2026-12-12T05:01:51.859Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
