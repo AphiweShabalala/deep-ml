@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:30:59.798Z",
+  "generated_at": "2026-12-13T06:03:55.204Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -941,6 +941,19 @@
       "last_pushed_at": "2026-12-12T05:30:56.803Z",
       "language": "python",
       "lines": 22
+    },
+    "lab:12": {
+      "kind": "lab",
+      "id": "12",
+      "title": "PyTorch: Implement Your Own Gradient Descent Training Step",
+      "difficulty": "medium",
+      "category": "PyTorch Fundamentals",
+      "url": "https://www.deep-ml.com/labs/12",
+      "path": "labs/0012-pytorch-implement-your-own-gradient-descent-training-step",
+      "first_solved_at": "2026-12-13T06:03:49.104Z",
+      "last_pushed_at": "2026-12-13T06:03:49.104Z",
+      "language": "python",
+      "lines": 69
     }
   }
 }
