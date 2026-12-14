@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:21:28.904Z",
+  "generated_at": "2026-12-14T10:27:43.184Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -967,6 +967,19 @@
       "last_pushed_at": "2026-12-14T10:21:20.540Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:955": {
+      "kind": "problem",
+      "id": "955",
+      "title": "Simple Self-Attention Without Trainable Weights",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/955",
+      "path": "problems/0955-simple-self-attention-without-trainable-weights",
+      "first_solved_at": "2026-12-14T10:27:34.951Z",
+      "last_pushed_at": "2026-12-14T10:27:34.951Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
