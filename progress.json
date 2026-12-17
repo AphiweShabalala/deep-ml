@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:27:37.966Z",
+  "generated_at": "2026-12-17T05:42:27.654Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -1071,6 +1071,19 @@
       "last_pushed_at": "2026-12-17T05:27:37.028Z",
       "language": "python",
       "lines": 37
+    },
+    "problem:1226": {
+      "kind": "problem",
+      "id": "1226",
+      "title": "Implement ReLU and Leaky ReLU",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1226",
+      "path": "problems/1226-implement-relu-and-leaky-relu",
+      "first_solved_at": "2026-12-17T05:42:26.867Z",
+      "last_pushed_at": "2026-12-17T05:42:26.867Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }
