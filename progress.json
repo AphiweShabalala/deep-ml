@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:47:06.398Z",
+  "generated_at": "2026-12-18T04:51:14.773Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -1227,6 +1227,19 @@
       "last_pushed_at": "2026-12-18T04:47:04.362Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:1218": {
+      "kind": "problem",
+      "id": "1218",
+      "title": "Count Parameters of a Sequential Model",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1218",
+      "path": "problems/1218-count-parameters-of-a-sequential-model",
+      "first_solved_at": "2026-12-18T04:51:12.870Z",
+      "last_pushed_at": "2026-12-18T04:51:12.870Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
